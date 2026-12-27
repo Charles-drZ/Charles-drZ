@@ -23,7 +23,7 @@ I build independent native applications for Apple's platforms, with a systems-in
 
 ## About
 
-My main projects are **GlassBox**, an iOS and watchOS wellbeing product, and **GlassPort**, a native macOS developer workspace. I focus on platform integrations, state and persistence, application lifecycle, and testing that distinguishes a successful build from observed behavior.
+My main project is **GlassBox**, an iOS and watchOS wellbeing product, which I am preparing for release. **GlassPort**, a native macOS developer workspace, is paused until GlassBox ships. I focus on platform integrations, state and persistence, application lifecycle, and testing that distinguishes a successful build from observed behavior.
 
 My professional background is in telecommunications, device management and systems integration. I bring that experience into native Apple development through disciplined debugging, explicit state modeling and recovery-oriented engineering.
 
@@ -39,13 +39,13 @@ A wellbeing and productivity app for iPhone, with **Settle** as a dedicated Appl
 
 [Product overview and real iPhone screenshots](https://github.com/Charles-drZ/glassbox-showcase) · [Habits engineering case study](https://github.com/Charles-drZ/glassbox-showcase/blob/main/docs/habits-week-evidence.md)
 
-### [GlassPort: Native macOS](https://github.com/Charles-drZ/glassport-showcase)
+### [GlassPort: Native macOS](https://github.com/Charles-drZ/glassport-showcase) (paused)
 
 A native developer workspace that brings local shells, SSH connections and terminal sessions into one AppKit application.
 
 **Swift · AppKit · SwiftTerm · PTY · system OpenSSH**
 
-**Status:** The accepted foundation restores persistent workspace intent while starting fresh terminal processes. Draft features are not presented as shipped.
+**Status:** Paused until GlassBox ships. The accepted foundation restores persistent workspace intent while starting fresh terminal processes. Draft features are not presented as shipped.
 
 [Project overview](https://github.com/Charles-drZ/glassport-showcase) · [Architecture note](https://github.com/Charles-drZ/glassport-showcase/blob/main/docs/native-workspace-architecture.md)
 
@@ -78,10 +78,8 @@ A test run counts as a pass only with the tested commit SHA, the exact command, 
 
 My focus is native Apple development. These projects show how I approach systems, tooling and operations more broadly:
 
-- **[AI-agent runtime](https://github.com/Charles-drZ/glassoft-agent-runtime-showcase)**: a Go control plane for coding agents with sandboxed execution, evidence-based validation and fail-closed behavior. Ongoing.
-- **[Go diagnostics](https://github.com/Charles-drZ/nodemedic-showcase)**: a local-first node diagnostics product with a single-binary Doctor, SQLite history and an HTTP API.
 - **[Raspberry Pi infrastructure](https://github.com/Charles-drZ/raspberry-home-showcase)**: self-hosted, local-first home automation and operations.
-- **[Web-based Swift learning project](case-studies/ai-learning-platform.md)** and **[web development](case-studies/glassoft-web.md)**.
+- **[Web development](case-studies/glassoft-web.md)**.
 
 **Additional engineering notes:** [all notes](engineering-notes/README.md) · [infrastructure](case-studies/glassoft-infrastructure.md)
 
