@@ -15,7 +15,7 @@ I build independent native applications for Apple's platforms, with a systems-in
 ![watchOS](https://img.shields.io/badge/watchOS-1D1D1F?style=flat-square&logo=apple&logoColor=white)
 ![HealthKit](https://img.shields.io/badge/HealthKit-FF2D55?style=flat-square&logo=apple&logoColor=white)
 
-[LinkedIn](https://linkedin.com/in/charles-drzs) · [GitHub](https://github.com/Charles-drZ)
+[glassoft.hu](https://glassoft.hu) · [LinkedIn](https://linkedin.com/in/charles-drzs)
 
 </div>
 
@@ -31,13 +31,21 @@ My professional background is in telecommunications, device management and syste
 
 ### [GlassBox: iOS & watchOS](https://github.com/Charles-drZ/glassbox-showcase)
 
-A wellbeing and productivity app for iPhone, with **Settle** as a dedicated Apple Watch meditation experience. It is built around a calm, non-manipulative product philosophy and treats user data as something to protect, not to reconstruct.
+A wellbeing and productivity app for iPhone and Apple Watch: tasks, habits, mood, journal and meditation, built around a calm, non-manipulative product philosophy. It treats user data as something to protect, not to reconstruct.
 
 **Swift · SwiftUI · SwiftData · CloudKit · HealthKit · StoreKit 2 · watchOS**
 
-**Status:** TestFlight builds are available. The next build is the production release, currently in preparation. Not yet on the App Store.
+**Status:** In TestFlight, being prepared for the App Store.
 
 [Product overview and real iPhone screenshots](https://github.com/Charles-drZ/glassbox-showcase) · [Habits engineering case study](https://github.com/Charles-drZ/glassbox-showcase/blob/main/docs/habits-week-evidence.md)
+
+### GlassBox Settle: Apple Watch
+
+A standalone meditation app for Apple Watch.
+
+**Swift · SwiftUI · HealthKit · watchOS**
+
+**Status:** In preparation for the App Store.
 
 ### [GlassPort: Native macOS](https://github.com/Charles-drZ/glassport-showcase) (paused)
 
@@ -56,7 +64,7 @@ A native developer workspace that brings local shells, SSH connections and termi
 | SwiftUI, AppKit, UIKit | SwiftData, CloudKit | XCTest, Swift Testing |
 | watchOS, HealthKit | Persistence and recovery | `.xcresult` evidence |
 | StoreKit 2 | Explicit state modeling | Physical-device validation |
-| Native platform conventions | Data integrity | GitHub Actions CI |
+| Native platform conventions | Data integrity | Xcode Cloud |
 
 ## Engineering evidence
 
@@ -68,18 +76,18 @@ The core product source is private. These public studies explain specific decisi
 
 ## How I develop
 
-I work with AI coding agents (**Claude and Codex**) inside a ticket-first, evidence-gated process. Scope is recorded in the issue before any code is written, each ticket has one branch owner, and agents never hold device, data, merge or release authority.
+I build with two AI agents, **Claude and Codex**, in a ticket-first, evidence-gated process. Claude coordinates the work, develops, reviews and integrates. Codex is an equal developer and independent reviewer. No agent accepts its own work. I decide what the product is, what gets accepted and every irreversible step.
 
-A test run counts as a pass only with the tested commit SHA, the exact command, the exit code and result counts read from the `.xcresult` bundle. Compilation, assertions, behavior observed on a physical iPhone, and product acceptance are reported as four separate claims.
+Builds and tests run in Xcode Cloud. A test run counts as a pass only for a known commit with real result counts. Compilation, tests, behavior observed on a physical iPhone and product acceptance are four separate claims.
 
-[Skill-guided Apple development workflow](https://github.com/Charles-drZ/glassbox-development-workflow) · [Detailed skill case study](https://github.com/Charles-drZ/glassbox-development-workflow/blob/main/docs/skill-guided-apple-development.md)
+[How I build with Claude and Codex](https://github.com/Charles-drZ/glassbox-development-workflow)
 
 ## Beyond Apple platforms
 
 My focus is native Apple development. These projects show how I approach systems, tooling and operations more broadly:
 
 - **[Raspberry Pi infrastructure](https://github.com/Charles-drZ/raspberry-home-showcase)**: self-hosted, local-first home automation and operations.
-- **[Web development](case-studies/glassoft-web.md)**.
+- **Web development**: [glassoft.hu](https://glassoft.hu) · [case study](case-studies/glassoft-web.md).
 
 **Additional engineering notes:** [all notes](engineering-notes/README.md) · [infrastructure](case-studies/glassoft-infrastructure.md)
 
